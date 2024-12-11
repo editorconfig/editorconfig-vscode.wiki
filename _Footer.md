@@ -1,1 +1,1 @@
-@simplexpay.com
+https://simplexpay.com
